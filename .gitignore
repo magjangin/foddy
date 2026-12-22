@@ -1,0 +1,55 @@
+# 빌드 결과물·도구 캐시
+bin/
+obj/
+.vs/
+publish/
+node_modules/
+target/
+dist/
+packages/
+__pycache__/
+.venv/
+venv/
+.wrangler/
+.idea/
+*.pyc
+*.pdb
+*.obj
+*.user
+*.log
+*.nupkg
+Thumbs.db
+desktop.ini
+nul
+
+# 비밀 값
+.env
+*.pem
+*.pfx
+*.key
+client_secret*.json
+token*.json
+
+# 게임에서 뽑아낸 코드·원본 (게임이 있으면 다시 만들 수 있음)
+[Dd]ecompiled*/
+[Dd]ecompile/
+[Dd]ecomp/
+*_decompiled/
+Assembly-CSharp/
+디컴파일 폴더/
+dump/
+dumps/
+il2cpp_dump/
+cpp2il_*/
+src_dummy/
+slices/
+IsilDump/
+SigDump/
+save_backup/
+*.sav
+*.apk
+*.dex
+*.dll
+*.exe
+*.addon32
+.claude/settings.local.json
